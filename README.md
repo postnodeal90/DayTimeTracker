@@ -136,6 +136,5 @@ This project is licensed under the MIT License.
 
 ## Author
 
-Your Name - [@yourhandle](https://twitter.com/yourhandle)
-
-Project Link: [https://github.com/YOUR_USERNAME/DayTimeTracker](https://github.com/YOUR_USERNAME/DayTimeTracker)
+postnodeal90
+Project Link: [https://github.com/postnodeal90/DayTimeTracker](https://github.com/postnodeal90/DayTimeTracker)
